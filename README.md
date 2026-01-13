@@ -24,6 +24,7 @@ A production-ready RESTful API built for managing favorite recipes, specifically
 The application requires a PostgreSQL database. A pre-configured `docker-compose.yml` is provided.
 
 ```bash
+docker-compose down -d
 docker-compose up -d
 
 # Clean, test, and package
@@ -32,4 +33,4 @@ mvn clean install
 # Run the application
 mvn spring-boot:run
 
-The application will be available at: http://localhost:8080
+The application will be available at: http://localhost:8080/swagger-ui/index.html
